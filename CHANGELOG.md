@@ -9,6 +9,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 > be reverted on the next release PR; if you need to amend an entry,
 > open a follow-up PR with a `docs:` prefix instead.
 
+## [1.0.7](https://github.com/heavygee/openacp-openai-tts-plugin/compare/v1.0.6...v1.0.7) (2026-12-20)
+
+
+### Bug Fixes
+
+* pin GitHub Actions to Node 24 majors ([#59](https://github.com/heavygee/openacp-openai-tts-plugin/issues/59)) ([451e315](https://github.com/heavygee/openacp-openai-tts-plugin/commit/451e3157090a233d5d1ca09155c58f019ebac8fb)), refs [#58](https://github.com/heavygee/openacp-openai-tts-plugin/issues/58)
+* pin GitHub Actions to Node 24 majors ([#63](https://github.com/heavygee/openacp-openai-tts-plugin/issues/63)) ([b48c1d4](https://github.com/heavygee/openacp-openai-tts-plugin/commit/b48c1d470eb16d8e67796a61a6770f280e435b53)), refs [#62](https://github.com/heavygee/openacp-openai-tts-plugin/issues/62)
+* replace broken EndBug label-sync action ([#65](https://github.com/heavygee/openacp-openai-tts-plugin/issues/65)) ([4ee1061](https://github.com/heavygee/openacp-openai-tts-plugin/commit/4ee106103bd5c99f342bfbc3fc0d72f6255dc6e3)), refs [#64](https://github.com/heavygee/openacp-openai-tts-plugin/issues/64)
+
+
+### Continuous Integration
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#55](https://github.com/heavygee/openacp-openai-tts-plugin/issues/55)) ([aaff132](https://github.com/heavygee/openacp-openai-tts-plugin/commit/aaff13272a164b403c350ec074c5605cc230d00c))
+* **deps:** bump softprops/action-gh-release from 3.0.3 to 3.0.4 ([#52](https://github.com/heavygee/openacp-openai-tts-plugin/issues/52)) ([7941725](https://github.com/heavygee/openacp-openai-tts-plugin/commit/79417255512e206b1caf8f62436d4159356e83ea))
+* **deps:** bump softprops/action-gh-release from 3.0.4 to 3.0.5 ([#54](https://github.com/heavygee/openacp-openai-tts-plugin/issues/54)) ([033dd75](https://github.com/heavygee/openacp-openai-tts-plugin/commit/033dd754392b057a9991a42821f7b6aac705c43a))
+* **deps:** bump softprops/action-gh-release from 5113cdc90fd4d541c801c55356214017bf5ae34b to efb35369e0ad2afab669f228072c1b0d510eae64 ([#49](https://github.com/heavygee/openacp-openai-tts-plugin/issues/49)) ([4995081](https://github.com/heavygee/openacp-openai-tts-plugin/commit/49950811c1462be81c7885ee999cbab159d2dd6f))
+
 ## [1.0.6](https://github.com/heavygee/openacp-openai-tts-plugin/compare/v1.0.5...v1.0.6) (2026-10-20)
 
 
